@@ -1,0 +1,15 @@
+<resources>
+	<string name="app_name">Multi Language App</string>
+
+	<string name="title_greeting">Welcome!</string>
+	<string name="email_label">Email Address</string>
+	<string name="password_label">Password</string>
+	<string name="login">Login</string>
+	<string name="signup_prompt">Don\'t have account? Sign Up</string>
+
+	<string name="menu_language">Language</string>
+	<string name="lang_vi">Tiếng Việt</string>
+	<string name="lang_en">English</string>
+	<string name="lang_fr">Français</string>
+</resources>
+

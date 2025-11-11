@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+	android:background="@color/screen_blue"
+    tools:context=".MainActivity">
+
+	<TextView
+		android:id="@+id/tvTitle"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="@string/title_greeting"
+		android:textAppearance="?attr/textAppearanceHeadline4"
+		android:textStyle="bold"
+		android:textColor="@color/text_on_blue"
+		app:layout_constraintTop_toTopOf="parent"
+		app:layout_constraintStart_toStartOf="parent"
+		app:layout_constraintEnd_toEndOf="parent"
+		android:layout_marginTop="48dp" />
+
+	<EditText
+		android:id="@+id/etEmail"
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:hint="@string/email_label"
+		android:inputType="textEmailAddress"
+		android:textColor="@color/text_on_blue"
+		android:textColorHint="@color/text_on_blue"
+		app:layout_constraintTop_toBottomOf="@id/tvTitle"
+		app:layout_constraintStart_toStartOf="parent"
+		app:layout_constraintEnd_toEndOf="parent"
+		android:layout_marginStart="24dp"
+		android:layout_marginEnd="24dp"
+		android:layout_marginTop="32dp" />
+
+	<EditText
+		android:id="@+id/etPassword"
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:hint="@string/password_label"
+		android:inputType="textPassword"
+		android:textColor="@color/text_on_blue"
+		android:textColorHint="@color/text_on_blue"
+		app:layout_constraintTop_toBottomOf="@id/etEmail"
+		app:layout_constraintStart_toStartOf="parent"
+		app:layout_constraintEnd_toEndOf="parent"
+		android:layout_marginStart="24dp"
+		android:layout_marginEnd="24dp"
+		android:layout_marginTop="16dp" />
+
+	<Button
+		android:id="@+id/btnLogin"
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:text="@string/login"
+		app:layout_constraintTop_toBottomOf="@id/etPassword"
+		app:layout_constraintStart_toStartOf="parent"
+		app:layout_constraintEnd_toEndOf="parent"
+		android:layout_marginStart="24dp"
+		android:layout_marginEnd="24dp"
+		android:layout_marginTop="24dp" />
+
+	<TextView
+		android:id="@+id/tvSignup"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="@string/signup_prompt"
+		android:textColor="@color/text_on_blue"
+		app:layout_constraintTop_toBottomOf="@id/btnLogin"
+		app:layout_constraintStart_toStartOf="parent"
+		app:layout_constraintEnd_toEndOf="parent"
+		android:layout_marginTop="16dp" />
+
+	<LinearLayout
+		android:id="@+id/languageBar"
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:orientation="horizontal"
+		app:layout_constraintBottom_toBottomOf="parent"
+		app:layout_constraintStart_toStartOf="parent"
+		app:layout_constraintEnd_toEndOf="parent"
+		android:layout_marginStart="24dp"
+		android:layout_marginEnd="24dp"
+		android:layout_marginBottom="24dp"
+		android:gravity="center">
+
+		<TextView
+			android:id="@+id/langVi"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/lang_vi"
+			android:textStyle="bold"
+			android:textColor="@color/text_on_blue"
+			android:padding="8dp" />
+
+		<TextView
+			android:id="@+id/langEn"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/lang_en"
+			android:textStyle="bold"
+			android:textColor="@color/text_on_blue"
+			android:padding="8dp"
+			android:layout_marginStart="16dp"
+			android:layout_marginEnd="16dp" />
+
+		<TextView
+			android:id="@+id/langFr"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="@string/lang_fr"
+			android:textStyle="bold"
+			android:textColor="@color/text_on_blue"
+			android:padding="8dp" />
+	</LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

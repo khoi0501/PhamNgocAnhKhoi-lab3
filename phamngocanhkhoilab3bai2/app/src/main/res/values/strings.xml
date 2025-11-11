@@ -1,0 +1,16 @@
+<resources>
+	<string name="app_name">Multi Language App</string>
+
+	<!-- Common labels -->
+	<string name="title_greeting">Xin chào</string>
+	<string name="email_label">Email</string>
+	<string name="password_label">Mật khẩu</string>
+	<string name="login">Đăng nhập</string>
+	<string name="signup_prompt">Không có tài khoản. Vui lòng đăng ký</string>
+
+	<!-- Menu -->
+	<string name="menu_language">Ngôn ngữ</string>
+	<string name="lang_vi">Tiếng Việt</string>
+	<string name="lang_en">English</string>
+	<string name="lang_fr">Français</string>
+</resources>
