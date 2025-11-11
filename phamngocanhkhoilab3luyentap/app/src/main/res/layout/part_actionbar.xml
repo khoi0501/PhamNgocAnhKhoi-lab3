@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="56dp"
+	android:background="@color/greenLight"
+	android:gravity="center_vertical"
+	android:orientation="horizontal"
+	android:paddingStart="12dp"
+	android:paddingEnd="12dp">
+
+	<ImageView
+		android:id="@+id/iv_back"
+		android:layout_width="24dp"
+		android:layout_height="24dp"
+		android:src="@drawable/ic_back"
+		android:visibility="gone"
+		tools:visibility="visible"
+		tools:ignore="ContentDescription" />
+
+	<TextView
+		android:id="@+id/tv_title"
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:layout_marginStart="12dp"
+		android:layout_weight="1"
+		android:textColor="@color/white"
+		android:textSize="18sp"
+		android:textStyle="bold"
+		tools:text="Truyện cười" />
+</LinearLayout>
+
+

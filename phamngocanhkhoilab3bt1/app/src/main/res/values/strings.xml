@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">phamngocanhkhoilab3bt1</string>
+    <string name="switch_allow_landscape_label">Bật cho phép xoay ngang</string>
+    <string name="orientation_state_on">Trạng thái: Cho phép xoay ngang</string>
+    <string name="orientation_state_off">Trạng thái: Khóa xoay ngang</string>
+    <string name="full_name_label">Họ và tên : Phạm Ngọc Anh Khôi</string>
+</resources>

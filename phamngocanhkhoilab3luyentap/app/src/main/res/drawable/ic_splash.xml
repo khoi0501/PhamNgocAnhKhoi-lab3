@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+	android:width="200dp"
+	android:height="100dp"
+	android:viewportWidth="200"
+	android:viewportHeight="100">
+	<!-- Simple placeholder splash mark -->
+	<path
+		android:fillColor="@color/white"
+		android:pathData="M10,20 h180 a10,10 0 0 1 10,10 v40 a10,10 0 0 1 -10,10 h-180 a10,10 0 0 1 -10,-10 v-40 a10,10 0 0 1 10,-10 z" />
+	<path
+		android:fillColor="@color/greenLight"
+		android:pathData="M20,30 h160 a5,5 0 0 1 5,5 v30 a5,5 0 0 1 -5,5 h-160 a5,5 0 0 1 -5,-5 v-30 a5,5 0 0 1 5,-5 z" />
+</vector>
+
+
